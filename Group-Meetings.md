@@ -37,6 +37,20 @@
     - Database: SQL (TBD)
   - Choose Fidelio and Thomas to do the TA meetings
 
+### Meeting 3
+
+| Date         | Start Time | Length          |
+| ------------ | ---------- | --------------- |
+| 23 Jan, 2026 | 5 PM       | 2 hours 30 mins |
+
+- Participants: Fidelio, Farah, Mohamed, Thomas
+- What we discussed:
+  - Created vision statement and project summary
+  - Created user stories + acceptance tests
+  - Created block diagram design
+  - Created the project proposal
+  - Added tasks breakdown for each user stories
+
 ## Sprint 2
 
 ## Sprint 3
