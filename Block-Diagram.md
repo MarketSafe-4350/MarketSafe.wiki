@@ -1,1 +1,1 @@
-<img width="1170" height="747" alt="BlockDiagram-MarketSafe" src="https://github.com/user-attachments/assets/30b6a1cd-4341-47fe-b669-dc4926b9c12c" />
+<img width="1170" height="700" alt="BlockDiagram-MarketSafe" src="https://github.com/user-attachments/assets/caa324b5-de70-43b3-9fbf-02083790eeb5" />
