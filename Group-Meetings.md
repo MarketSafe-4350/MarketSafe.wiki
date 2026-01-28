@@ -51,6 +51,18 @@
   - Created the project proposal
   - Added tasks breakdown for each user stories
 
+### Meeting 4
+
+| Date         | Start Time | Length  |
+| ------------ | ---------- | ------- |
+| 27 Jan, 2026 | 5 PM       | 2 hours |
+
+- Participants: all team members
+- What we discussed:
+  - added acceptance criteria and definition of done to our user stories
+  - review project proposal presentation
+  - went through sprint 1 rubrics together
+
 ## Sprint 2
 
 ## Sprint 3
