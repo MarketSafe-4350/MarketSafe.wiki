@@ -65,6 +65,23 @@
 
 ## Sprint 2
 
+### Meeting 1
+
+| Date        | Start Time | Length          |
+| ----------- | ---------- | --------------- |
+| 3 Feb, 2026 | 5 PM       | 3 hours 30 mins |
+
+- Participants: all team members
+- What we discussed:
+  - talked about branching strategies
+  - decide on branching naming conventions
+  - discussed on coding standards
+  - tests conventions (code coverage, libraries)
+  - code review standards and pull request templates
+  - usage of gen AI
+  - commit messages format
+  - set up project structures
+
 ## Sprint 3
 
 ## Sprint 4
