@@ -82,6 +82,17 @@
   - commit messages format
   - set up project structures
 
+### Meeting 2
+
+| Date        | Start Time | Length         |
+| ----------- | ---------- | -------------- |
+| 4 Feb, 2026 | 7 PM       | 1 hour 30 mins |
+
+- Participants: all team members
+- What we discussed:
+  - created detailed tasks for the 1st feature
+  - divided created tasks
+
 ## Sprint 3
 
 ## Sprint 4
