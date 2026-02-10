@@ -93,6 +93,18 @@
   - created detailed tasks for the 1st feature
   - divided created tasks
 
+### Meeting 3
+
+| Date        | Start Time | Length         |
+| ----------- | ---------- | -------------- |
+| 8 Feb, 2026 | 1 PM       | 2 hour 30 mins |
+
+- Participants: Farah, Fidelio, Mohamed
+- What we discussed:
+  - CI setup
+  - Docker setup
+  - Database setup
+
 ## Sprint 3
 
 ## Sprint 4
