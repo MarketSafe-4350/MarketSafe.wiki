@@ -105,6 +105,27 @@
   - Docker setup
   - Database setup
 
+### Meeting 4
+
+| Date         | Start Time | Length  |
+| ------------ | ---------- | ------- |
+| 10 Feb, 2026 | 5 PM       | 30 mins |
+
+- Participants: all team members
+- What we discussed:
+  - Progress updates
+
+### Meeting 5
+
+| Date         | Start Time | Length         |
+| ------------ | ---------- | -------------- |
+| 17 Feb, 2026 | 5 PM       | 1 hour 30 mins |
+
+- Participants: all team members
+- What we discussed:
+  - Progress updates
+  - assign tasks for 2nd feature
+
 ## Sprint 3
 
 ## Sprint 4
