@@ -90,7 +90,7 @@
 
 - Participants: all team members
 - What we discussed:
-  - created detailed tasks for the 1st feature
+  - created detailed tasks for the 1st feature (User Account Management)
   - divided created tasks
 
 ### Meeting 3
@@ -124,7 +124,19 @@
 - Participants: all team members
 - What we discussed:
   - Progress updates
-  - assign tasks for 2nd feature
+  - Assigned tasks for 2nd feature (Marketplace Listings)
+
+### Meeting 6
+| Date         | Start Time | Length         |
+| ------------ | ---------- | -------------- |
+| 24 Feb, 2026 | 4 PM       | 1 hour 30 mins |
+
+- Participants: all team members
+- What we discussed:
+  - Progress updates
+  - Assigned tasks for 3rd feature (Search)
+  - Discuss on how we would handle image in the backend
+  - Created and assigned tasks for 1st sprint cleanup
 
 ## Sprint 3
 
