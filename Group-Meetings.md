@@ -176,7 +176,9 @@
 | ----------- | ---------- | ------- |
 | 9 Mar, 2026 | 4 PM       | 2 hours |
 
-- Technical presentation overview and practice
+- Participants: all team members
+- What we discussed:
+  - Technical presentation overview and practice
 
 ### Meeting 2
 
@@ -184,7 +186,9 @@
 | ------------ | ---------- | ------- |
 | 10 Mar, 2026 | 4 PM       | 2 hours |
 
-- Sprint 3 tasks creation
-- Divided tasks to group members
+- Participants: all team members
+- What we discussed:
+  - Sprint 3 tasks creation
+  - Divided tasks to group members
 
 ## Sprint 4
