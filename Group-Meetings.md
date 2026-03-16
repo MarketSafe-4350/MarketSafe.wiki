@@ -139,7 +139,7 @@
   - Discuss on how we would handle image in the backend
   - Created and assigned tasks for 1st sprint cleanup
 
-### Meeting 6
+### Meeting 7
 
 | Date        | Start Time | Length  |
 | ----------- | ---------- | ------- |
@@ -169,5 +169,22 @@
     - Mention how we use mat library?
 
 ## Sprint 3
+
+### Meeting 1
+
+| Date        | Start Time | Length  |
+| ----------- | ---------- | ------- |
+| 9 Mar, 2026 | 4 PM       | 2 hours |
+
+- Technical presentation overview and practice
+
+### Meeting 2
+
+| Date         | Start Time | Length  |
+| ------------ | ---------- | ------- |
+| 10 Mar, 2026 | 4 PM       | 2 hours |
+
+- Sprint 3 tasks creation
+- Divided tasks to group members
 
 ## Sprint 4
