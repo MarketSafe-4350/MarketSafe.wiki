@@ -191,4 +191,15 @@
   - Sprint 3 tasks creation
   - Divided tasks to group members
 
+### Meeting 3
+
+| Date         | Start Time | Length  |
+| ------------ | ---------- | ------- |
+| 16 Mar, 2026 | 4 PM       | 2 hours |
+
+- Participants: all team members
+- What we discussed:
+  - Stand up meeting, provided updates with tasks
+  - Discuss about docker changes, new environment setup
+
 ## Sprint 4

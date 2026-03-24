@@ -1,1 +1,13 @@
-<img width="1170" height="700" alt="BlockDiagram-MarketSafe" src="https://github.com/user-attachments/assets/caa324b5-de70-43b3-9fbf-02083790eeb5" />
+# Design Diagrams
+
+## Block Diagram
+
+Shows the high-level architecture: Angular frontend communicates with a Python FastAPI backend over REST, backed by a MySQL database, with MinIO handling file storage for listing images. Everything runs in Docker containers.
+
+![BlockDiagram-MarketSafe](https://github.com/MarketSafe-4350/MarketSafe/blob/main/docs/BlockDiagram-MarketSafe.png?raw=true)
+
+## ER Diagram
+
+Shows the database schema and relationships between entities (users, listings, offers, ratings, comments).
+
+![ERDiagram-MarketSafe](https://github.com/MarketSafe-4350/MarketSafe/blob/main/docs/ERDiagram-MarketSafe.png?raw=true)
