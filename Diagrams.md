@@ -16,4 +16,4 @@ Shows the database schema and relationships between entities (users, listings, o
 
 Shows the interaction flows between frontend, backend, and database for sprint 2 features.
 
-[Sequence Diagrams - Sprint 2](https://github.com/MarketSafe-4350/MarketSafe/blob/main/docs/Sequence-Diagrams.pdf)
+[Sequence Diagrams](https://github.com/MarketSafe-4350/MarketSafe/blob/main/docs/Sequence_Diagrams.pdf)
