@@ -202,4 +202,23 @@
   - Stand up meeting, provided updates with tasks
   - Discuss about docker changes, new environment setup
 
+### Meeting 4
+
+| Date         | Start Time | Length  |
+| ------------ | ---------- | ------- |
+| 24 Mar, 2026 | 11:30 PM   | 2 hours |
+
+- Participants: all team members
+- What we discussed:
+  - Stand up meeting, provided updates with tasks
+  - went through sprint 3 rubric
+
 ## Sprint 4
+
+| Date         | Start Time | Length  |
+| ------------ | ---------- | ------- |
+| 31 Mar, 2026 | 11:30 PM   | 2 hours |
+
+- Participants: all team members
+- What we discussed:
+  - Went through the sonar cloud analysis and decided on which tasks to fix
